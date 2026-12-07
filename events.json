@@ -1,0 +1,29 @@
+{
+  "onset": {
+    "LongName": "Event onset",
+    "Description": "Movement cycle or MVC trial onset relative to the start of the recording",
+    "Units": "s"
+  },
+  "duration": {
+    "LongName": "Event duration",
+    "Description": "Movement cycle or MVC trial duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "LongName": "Movement or MVC event category",
+    "Description": "Experimental locomotion cycle, stool transition cycle, or MVC contraction stage",
+    "Levels": {
+      "mvc_stage_1": "Maximum voluntary contraction stage 1 (VL, RF, VM): seated ~90 deg knee flexion, maximal knee extension against manual ankle resistance for 5 s (Koo et al., 2025)",
+      "mvc_stage_2": "Maximum voluntary contraction stage 2 (TA): seated maximal ankle dorsiflexion against manual dorsum-of-foot resistance for 5 s (Koo et al., 2025)",
+      "mvc_stage_3": "Maximum voluntary contraction stage 3 (BF, ST): prone ~45 deg knee flexion, maximal knee flexion against manual ankle resistance for 5 s (Koo et al., 2025)",
+      "mvc_stage_4": "Maximum voluntary contraction stage 4 (GM, GL): standing maximal heel raises against manual shoulder resistance for 5 s (Koo et al., 2025)",
+      "mvc_stage_5": "Maximum voluntary contraction stage 5 (SM, SL, PL, PB): seated maximal plantarflexion and eversion against forefoot resistance band for 5 s (Koo et al., 2025)",
+      "gait_cycle": "Complete right-foot gait cycle (right-foot heel-strike to next right-foot heel-strike) derived from synchronized 100 Hz Vicon motion-capture/force-plate TargetFrame indices in RawData.mat (Koo et al., 2025)",
+      "sit_to_stand_cycle": "Sit-to-stand movement cycle derived from synchronized 100 Hz pelvis and shoulder motion-capture TargetFrame indices in RawData.mat (Koo et al., 2025)",
+      "stand_to_sit_cycle": "Stand-to-sit movement cycle derived from synchronized 100 Hz pelvis and shoulder motion-capture TargetFrame indices in RawData.mat (Koo et al., 2025)"
+    }
+  },
+  "step_id": {
+    "Description": "Upstream step/cycle struct identifier (e.g., Step01, Step02) or task_TrialXX MVC source field in RawData.mat"
+  }
+}

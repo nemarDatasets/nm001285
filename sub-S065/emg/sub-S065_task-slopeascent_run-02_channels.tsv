@@ -1,0 +1,13 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	target_muscle
+VL	EMG	uV	n/a	n/a	Surface EMG (upstream column: VastusLateralis)	2000.0	good	right vastus lateralis
+RF	EMG	uV	n/a	n/a	Surface EMG (upstream column: RectusFemoris)	2000.0	good	right rectus femoris
+VM	EMG	uV	n/a	n/a	Surface EMG (upstream column: VastusMedialis)	2000.0	good	right vastus medialis
+TA	EMG	uV	n/a	n/a	Surface EMG (upstream column: TibialisAnterior)	2000.0	good	right tibialis anterior
+BF	EMG	uV	n/a	n/a	Surface EMG (upstream column: BicepsFemoris)	2000.0	good	right biceps femoris
+ST	EMG	uV	n/a	n/a	Surface EMG (upstream column: Semitendinosus)	2000.0	good	right semitendinosus
+GM	EMG	uV	n/a	n/a	Surface EMG (upstream column: GastrocnemuisMedialis)	2000.0	good	right gastrocnemius medialis
+GL	EMG	uV	n/a	n/a	Surface EMG (upstream column: GastrocnemiusLateralis)	2000.0	good	right gastrocnemius lateralis
+SM	EMG	uV	n/a	n/a	Surface EMG (upstream column: SoleusMedialis)	2000.0	good	right soleus medialis
+SL	EMG	uV	n/a	n/a	Surface EMG (upstream column: SoleusLateralis)	2000.0	good	right soleus lateralis
+PL	EMG	uV	n/a	n/a	Surface EMG (upstream column: PeroneusLongus)	2000.0	good	right peroneus longus
+PB	EMG	uV	n/a	n/a	Surface EMG (upstream column: PeroneusBrevis)	2000.0	good	right peroneus brevis

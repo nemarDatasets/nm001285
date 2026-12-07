@@ -1,0 +1,33 @@
+{
+  "Name": "Comprehensive Human Locomotion and Electromyography Dataset: Gait120",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Seungbum Koo",
+    "Junyo Boo",
+    "Dongwook Seo",
+    "Minseung Kim"
+  ],
+  "EthicsApprovals": [
+    "This study was approved by the Institutional Review Board (IRB No. KH2023-053) at Korea Advanced Institute of Science and Technology (KAIST) to conduct the study and publicly share the anonymized data. Written informed consent was obtained from all participants prior to their participation in the experiment."
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://figshare.com/articles/dataset/27677016/1",
+      "DOI": "10.6084/m9.figshare.27677016.v1",
+      "Version": "1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-025-05391-0"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "nemar-digestion-framework Gait120 BIDS-EMG converter",
+      "Description": "Decoded raw 2000 Hz 12-muscle surface EMG tables (Volts -> uV) and 100 Hz TargetFrame step events from RawData.mat into zero-padded 24-bit BDF BIDS-EMG with SHA-1 deduplicated MVC_raw runs."
+    }
+  ],
+  "Version": "1.0.0",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

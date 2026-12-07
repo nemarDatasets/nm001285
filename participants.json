@@ -1,0 +1,52 @@
+{
+  "age": {
+    "Description": "Participant age at data collection (Subject_Demographics.xlsx)",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Biological sex of participant (Subject_Demographics.xlsx)",
+    "Levels": {
+      "M": "male"
+    }
+  },
+  "height_m": {
+    "Description": "Standing height in meters (Subject_Demographics.xlsx)",
+    "Units": "m"
+  },
+  "height_mm": {
+    "Description": "Standing height in millimeters (Anthropometric_Data_Participants.xlsx Sheet 1)",
+    "Units": "mm"
+  },
+  "body_mass_kg": {
+    "Description": "Body mass in kilograms (Subject_Demographics.xlsx & Anthropometric_Data_Participants.xlsx Sheet 1)",
+    "Units": "kg"
+  },
+  "leg_length_mm": {
+    "Description": "Lower-limb length in millimeters (Anthropometric_Data_Participants.xlsx Sheet 1)",
+    "Units": "mm"
+  },
+  "knee_width_mm": {
+    "Description": "Knee width in millimeters (Anthropometric_Data_Participants.xlsx Sheet 1)",
+    "Units": "mm"
+  },
+  "ankle_width_mm": {
+    "Description": "Ankle width in millimeters (Anthropometric_Data_Participants.xlsx Sheet 1)",
+    "Units": "mm"
+  },
+  "shoulder_offset_mm": {
+    "Description": "Shoulder offset in millimeters (Anthropometric_Data_Participants.xlsx Sheet 1)",
+    "Units": "mm"
+  },
+  "elbow_width_mm": {
+    "Description": "Elbow width in millimeters (Anthropometric_Data_Participants.xlsx Sheet 1)",
+    "Units": "mm"
+  },
+  "wrist_width_mm": {
+    "Description": "Wrist width in millimeters (Anthropometric_Data_Participants.xlsx Sheet 1)",
+    "Units": "mm"
+  },
+  "hand_thickness_mm": {
+    "Description": "Hand thickness in millimeters (Anthropometric_Data_Participants.xlsx Sheet 1)",
+    "Units": "mm"
+  }
+}
