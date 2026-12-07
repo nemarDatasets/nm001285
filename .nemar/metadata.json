@@ -1,0 +1,90 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Seungbum Koo": {
+      "orcid": "0000-0002-4843-1083"
+    },
+    "Junyo Boo": {
+      "orcid": "0009-0006-1531-5541"
+    },
+    "Dongwook Seo": {
+      "orcid": "0000-0002-6688-9442"
+    },
+    "Minseung Kim": {
+      "orcid": "0009-0009-2926-2104"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.27677016.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-025-05391-0",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001285",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001285",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Comprehensive Human Locomotion and Electromyography Dataset: Gait120",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "1.23 GB (4732 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "Gait120 is a BIDS-EMG conversion of a locomotion dataset containing 2,000 Hz, 12-channel wireless surface electromyography from the right lower limb of 120 healthy adult males. Participants performed five-stage maximum voluntary contractions and seven daily tasks: level walking, stair ascent and descent, slope ascent and descent, sit-to-stand, and stand-to-sit. The raw recordings were converted to 24-bit BDF with gait-cycle and transition events. Participant demographics and anthropometrics are included.",
+  "methods_description": "Twelve wireless Delsys Avanti bipolar surface EMG sensors were placed on right lower-limb muscles following SENIAM guidelines. They recorded at 2000 Hz, synchronized with a 13-camera 100 Hz Vicon motion-capture system and two 1,000 Hz AMTI force plates. Raw EMG voltages were converted to microvolts and stored as BDF. Duplicate MVC tables were removed by SHA-1 hashing.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "Gait",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
+    },
+    {
+      "term": "Locomotion",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008124"
+    },
+    {
+      "term": "surface EMG"
+    },
+    {
+      "term": "lower limb muscles"
+    },
+    {
+      "term": "maximum voluntary contraction"
+    },
+    {
+      "term": "stair and slope walking"
+    }
+  ],
+  "source_hash": "f50902bd6f390593bb45965601f336f23f3ba0f991bb71ec6da6276c819fcc6d"
+}
