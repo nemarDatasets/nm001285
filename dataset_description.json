@@ -28,6 +28,6 @@
       "Description": "Decoded raw 2000 Hz 12-muscle surface EMG tables (Volts -> uV) and 100 Hz TargetFrame step events from RawData.mat into zero-padded 24-bit BDF BIDS-EMG with SHA-1 deduplicated MVC_raw runs."
     }
   ],
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }
