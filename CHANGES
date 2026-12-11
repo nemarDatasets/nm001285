@@ -1,2 +1,2 @@
-1.0.0 2026-12-06
+1.0.0 2026-12-11
   - Initial BIDS-EMG conversion of Gait120 (120 healthy adult male participants, 2000 Hz 12-muscle right-leg Delsys Avanti raw surface EMG across 7 locomotion/transition tasks and deduplicated 5-stage MVC trials) from version-pinned Figshare v1 (10.6084/m9.figshare.27677016.v1).
