@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Comprehensive Human Locomotion and Electromyography Dataset: Gait120",
-  "description": "Gait120 is a BIDS-EMG conversion of a large open dataset of 12-channel, 2,000 Hz surface electromyography from the right lower limb of 120 healthy adult males. Participants performed five-stage maximum voluntary contractions and seven locomotion and stool-transition tasks: level walking, stair ascent and descent, slope ascent and descent, sit-to-stand, and stand-to-sit. Recordings are stored as 24-bit BDF files with gait-cycle and transition events, plus participant demographics and anthropometrics.",
-  "methods_description": "Twelve wireless Delsys Avanti bipolar surface EMG sensors were placed on right lower limb muscles following SENIAM guidelines. They were recorded at 2,000 Hz, synchronized with a 13-camera 100 Hz Vicon motion-capture system and two 1,000 Hz AMTI force plates via Vicon Nexus. Raw voltage data were converted to uV and stored as BDF, with events derived from the TargetFrame step annotations. Duplicate MVC tables were removed by SHA-1 hashing.",
+  "description": "Gait120 is a BIDS-EMG conversion of continuous 2,000 Hz, 12-channel wireless surface electromyography from the right lower limb of 120 healthy adult males. Recordings cover five-stage maximum voluntary contractions and seven daily locomotion and stool-transition tasks: level walking, stair ascent and descent, slope ascent and descent, sit-to-stand, and stand-to-sit. Raw sEMG was converted to 24-bit BDF with gait-cycle and transition events, along with participant demographics and anthropometrics.",
+  "methods_description": "Twelve wireless Delsys Avanti bipolar sEMG sensors were placed on right lower-limb muscles following SENIAM guidelines. Data were recorded at 2,000 Hz synchronously with a 13-camera Vicon motion-capture system and two AMTI force plates. Raw voltage waveforms were converted to microvolts in 24-bit BDF, and identical MVC tables were deduplicated by SHA-1 hash.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -43,10 +43,10 @@
       "term": "maximum voluntary contraction"
     },
     {
-      "term": "lower limb muscles"
+      "term": "stair and slope walking"
     },
     {
-      "term": "stair and slope walking"
+      "term": "sit-to-stand"
     }
   ],
   "related_identifiers": [
@@ -84,7 +84,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "7d7d628ca1b0eb81695ac24870a33003638d9b649c934ee359ceb2514c803904"
+  "source_hash": "c80921c43189a21cf155da0e471bedb28504706bca949112699e0249a452cfb3"
 }
