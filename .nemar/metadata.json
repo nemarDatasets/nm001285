@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Comprehensive Human Locomotion and Electromyography Dataset: Gait120",
-  "description": "Gait120 is a BIDS-EMG conversion of continuous 2,000 Hz, 12-channel wireless surface electromyography from the right lower limb of 120 healthy adult males. Recordings cover five-stage maximum voluntary contractions and seven daily locomotion and stool-transition tasks: level walking, stair ascent and descent, slope ascent and descent, sit-to-stand, and stand-to-sit. Raw sEMG was converted to 24-bit BDF with gait-cycle and transition events, along with participant demographics and anthropometrics.",
-  "methods_description": "Twelve wireless Delsys Avanti bipolar sEMG sensors were placed on right lower-limb muscles following SENIAM guidelines. Data were recorded at 2,000 Hz synchronously with a 13-camera Vicon motion-capture system and two AMTI force plates. Raw voltage waveforms were converted to microvolts in 24-bit BDF, and identical MVC tables were deduplicated by SHA-1 hash.",
+  "description": "Gait120 is a BIDS-EMG conversion of a dataset of continuous 2,000 Hz, 12-channel surface electromyography from the right lower limb of 120 healthy adult males aged 20-59 years. Participants performed five-stage maximum voluntary contractions and seven locomotion and stool-transition tasks: level walking, stair ascent and descent, slope ascent and descent, sit-to-stand, and stand-to-sit. The data are stored as 24-bit BDF recordings with gait-cycle and transition events, plus participant demographics and anthropometrics.",
+  "methods_description": "Twelve wireless Delsys Avanti bipolar surface EMG sensors were placed on right lower-limb muscles following SENIAM guidelines. They recorded at 2000 Hz, synchronized with a 13-camera 100 Hz Vicon motion-capture system and two 1,000 Hz AMTI force plates. Raw EMG voltages from the upstream MATLAB files were converted to microvolts and stored as BDF. Duplicate MVC recordings were removed by SHA-1 hashing, and step events were derived from the TargetFrame values.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,6 +27,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
+      "term": "EMG"
+    },
+    {
       "term": "Gait",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
@@ -37,16 +40,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D008124"
     },
     {
-      "term": "surface EMG"
+      "term": "lower limb"
     },
     {
       "term": "maximum voluntary contraction"
     },
     {
-      "term": "stair and slope walking"
-    },
-    {
-      "term": "sit-to-stand"
+      "term": "BIDS-EMG"
     }
   ],
   "related_identifiers": [
@@ -87,5 +87,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c80921c43189a21cf155da0e471bedb28504706bca949112699e0249a452cfb3"
+  "source_hash": "b95ed3d17c567191e9eca7497b17382829280e4737756ddf221c054ea73ad447"
 }
